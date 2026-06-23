@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Jay-talera
+- 👋 Hi, I’m @Jay-Jain
 - 👀 I’m interested in Machine Learning and Data Analysis
 - 🌱 I’m currently learning Data Structures, Data Analysis and Database Management
 - 💞️ I’m looking to collaborate on Python/Java Projects
